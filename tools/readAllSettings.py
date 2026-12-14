@@ -19,8 +19,11 @@ import zipfile
 
 import argparse
 
+from pathlib import Path
+
 from typing import Any
 
+import os
 
 def traverse_settings_tree(root: zipfile.Path) -> dict:
     assert root.is_dir()
@@ -49,6 +52,33 @@ def parse_args():
         help="Output the settings in JSON format.",
     )
     return parser.parse_args()
+
+
+def find_settings_file(release: str | None = None):
+    # For windows only...
+    mathworks_user_data_dir = Path(os.environ["AppData"]) / "MathWorks" / "MATLAB"
+    if not (mathworks_user_data_dir.exists() and mathworks_user_data_dir.is_dir()):
+        print(f"No MATLAB user data found at '{mathworks_user_data_dir}'")
+        sys.exit(1)
+
+    if release is not None:
+        release_user_data_dir = mathworks_user_data_dir / release.upper()
+        if not (release_user_data_dir.exists() and release_user_data_dir.is_dir()):
+            print(
+                f"ERROR: Release user data folder not found at '{release_user_data_dir}'"
+            )
+            sys.exit(1)
+    else:
+        all_release_dirs = [d for d in mathworks_user_data_dir.iterdir() if d.is_dir()]
+        if len(all_release_dirs) < 1:
+            print(f"No MATLAB user data found at '{mathworks_user_data_dir}'")
+            sys.exit(1)
+        all_release_dirs.sort()
+        release_user_data_dir = all_release_dirs[-1]
+
+    settings_file = release_user_data_dir / "matlab.mlsettings"
+    sys.stderr.write(f"Found settings file: {settings_file}\n")
+    return settings_file
 
 
 def output_pretty_settings(group: dict, indent: str):
@@ -84,8 +114,12 @@ def get_settings_tree(settings_file):
 
 def main():
     args = parse_args()
+    if args.settings_file:
+        settings_file = args.settings_file
+    else:
+        settings_file = find_settings_file()
 
-    settings_tree = get_settings_tree(args.settings_file)
+    settings_tree = get_settings_tree(settings_file)
 
     if args.json:
         output_json(settings_tree)

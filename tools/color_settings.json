@@ -1,0 +1,137 @@
+{
+  "c": {
+    "dark": {
+      "KeywordColor": "#ff0000",
+      "StringsColor": "#ff0000",
+      "CharactersColor": "#ff0000",
+      "CommentColor": "#ff0000",
+      "PreprocessorColor": "#ff0000"
+    }
+  },
+  "cpp": {
+    "dark": {
+      "KeywordColor": "#b994f1",
+      "StringsColor": "#2df4c0",
+      "CharactersColor": "#04d1f9",
+      "CommentColor": "#748cd6",
+      "PreprocessorColor": "#f67f81"
+    }
+  },
+  "html": {
+    "dark": {
+      "ErrorColor": "#ecb2f0",
+      "AttributeNameColor": "#f67f81",
+      "AttributeValueColor": "#f67f81",
+      "DoctypeDeclarationColor": "#2df4c0",
+      "ProcessingInstructionColor": "#2df4c0",
+      "TagColor": "#ff5370",
+      "CommentColor": "#748cd6",
+      "CharacterColor": "#04d1f9",
+      "CdataSectionColor": "#40ffff"
+    }
+  },
+  "java": {
+    "dark": {
+      "StringsColor": "#2df4c0",
+      "KeywordColor": "#b994f1",
+      "CommentColor": "#748cd6",
+      "CharactersColor": "#04d1f9"
+    }
+  },
+  "javascript": {
+    "dark": {
+      "KeywordColor": "#ff0000",
+      "StringsColor": "#ff0000",
+      "CommentColor": "#ff0000"
+    }
+  },
+  "json": {
+    "dark": {
+      "KeywordColor": "#00ffff",
+      "StringsColor": "#00ffff",
+      "CommentColor": "#00ffff"
+    }
+  },
+  "markdown": {
+    "dark": {
+      "HeadingColor": "#ffff00",
+      "HorizontalRuleColor": "#ffff00",
+      "ListColor": "#ffff00",
+      "BoldColor": "#ffff00",
+      "ItalicColor": "#ffff00",
+      "CodeBlockColor": "#ffff00",
+      "LinkColor": "#ffff00",
+      "HtmlColor": "#ffff00",
+      "CommentColor": "#ffff00",
+      "BlockQuoteColor": "#ffff00"
+    }
+  },
+  "python": {
+    "dark": {
+      "KeywordColor": "#ffff00",
+      "StringsColor": "#ffff00",
+      "CommentColor": "#ffff00",
+      "ErrorColor": "#ffff00"
+    }
+  },
+  "simscape": {
+    "dark": {
+      "KeywordColor": "#d1048b",
+      "CommentColor": "#d1048b",
+      "StringColor": "#d1048b",
+      "UnterminatedStringColor": "#d1048b"
+    }
+  },
+  "tlc": {
+    "dark": {
+      "CommentColor": "#748cd6",
+      "KeywordColor": "#b994f1",
+      "StringsColor": "#2df4c0",
+      "MacroColor": "#f67f81"
+    }
+  },
+  "typescript": {
+    "dark": {
+      "KeywordColor": "#ffff00",
+      "StringsColor": "#ffff00",
+      "CommentColor": "#ffff00"
+    }
+  },
+  "verilog": {
+    "dark": {
+      "KeywordColor": "#b994f1",
+      "StringColor": "#2df4c0",
+      "CommentColor": "#748cd6",
+      "OperatorColor": "#f67f81"
+    }
+  },
+  "vhdl": {
+    "dark": {
+      "KeywordColor": "#b994f1",
+      "OperatorColor": "#f67f81",
+      "StringColor": "#2df4c0",
+      "CommentColor": "#748cd6"
+    }
+  },
+  "xml": {
+    "dark": {
+      "ErrorColor": "#ff0000",
+      "AttributeNameColor": "#ff0000",
+      "AttributeValueColor": "#ff0000",
+      "DoctypeDeclarationColor": "#ff0000",
+      "ProcessingInstructionColor": "#ff0000",
+      "TagColor": "#ff0000",
+      "CommentColor": "#ff0000",
+      "CharacterColor": "#ff0000",
+      "CdataSectionColor": "#ff0000"
+    }
+  },
+  "yaml": {
+    "dark": {
+      "KeywordColor": "#ff0000",
+      "StringColor": "#ff0000",
+      "CommentColor": "#ff0000",
+      "LiteralColor": "#ff0000"
+    }
+  }
+}

@@ -6,13 +6,9 @@ import tempfile
 
 import argparse
 
-from pathlib import Path
-
-import os
-
-import sys
-
 import subprocess
+
+from readAllSettings import find_settings_file
 
 
 def parse_args():
@@ -23,32 +19,6 @@ def parse_args():
         help="Specify MATLAB release, otherwise latest installed release is used",
     )
     return parser.parse_args()
-
-
-def get_settings_file(release: str):
-    # For windows only...
-    mathworks_user_data_dir = Path(os.environ["AppData"]) / "MathWorks" / "MATLAB"
-    if not (mathworks_user_data_dir.exists() and mathworks_user_data_dir.is_dir()):
-        print(f"No MATLAB user data found at '{mathworks_user_data_dir}'")
-        sys.exit(1)
-
-    if release:
-        release_user_data_dir = mathworks_user_data_dir / release.upper()
-        if not (release_user_data_dir.exists() and release_user_data_dir.is_dir()):
-            print(
-                f"ERROR: Release user data folder not found at '{release_user_data_dir}'"
-            )
-            sys.exit(1)
-    else:
-        all_release_dirs = [d for d in mathworks_user_data_dir.iterdir() if d.is_dir()]
-        if len(all_release_dirs) < 1:
-            print(f"No MATLAB user data found at '{mathworks_user_data_dir}'")
-            sys.exit(1)
-        all_release_dirs.sort()
-        release_user_data_dir = all_release_dirs[-1]
-
-    settings_file = release_user_data_dir / "matlab.mlsettings"
-    return settings_file
 
 
 def _write_temp_files(settings_file, tmp1, tmp2):
@@ -62,7 +32,7 @@ def _write_temp_files(settings_file, tmp1, tmp2):
 def main():
     args = parse_args()
 
-    settings_file = get_settings_file(args.release)
+    settings_file = find_settings_file(args.release)
     print(f"Using settings file: {settings_file}")
 
     tmp1 = tempfile.NamedTemporaryFile("wt")

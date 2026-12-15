@@ -33,6 +33,13 @@
         }
       },
       "language": {
+        "c": {
+          "CharactersColor": [0, 215, 235],
+          "CommentColor": [114, 114, 114],
+          "KeywordColor": [108, 67, 165],
+          "PreprocessorColor": [255, 185, 0],
+          "StringsColor": [140, 224, 10]
+        },
         "cpp": {
           "BadCharactersColor": [127, 0, 7],
           "CharactersColor": [0, 215, 235],
@@ -59,10 +66,49 @@
           "KeywordColor": [108, 67, 165],
           "StringsColor": [140, 224, 10]
         },
+        "javascript": {
+          "CommentColor": [114, 114, 114],
+          "KeywordColor": [108, 67, 165],
+          "StringsColor": [140, 224, 10]
+        },
+        "json": {
+          "CommentColor": [114, 114, 114],
+          "KeywordColor": [108, 67, 165],
+          "StringsColor": [140, 224, 10]
+        },
+        "markdown": {
+          "HeadingColor": [108, 67, 165],
+          "HorizontalRuleColor": [161, 161, 161],
+          "ListColor": [208, 208, 208],
+          "BoldColor": [255, 255, 255],
+          "ItalicColor": [208, 208, 208],
+          "CodeBlockColor": [0, 215, 235],
+          "LinkColor": [0, 141, 248],
+          "HtmlColor": [0, 215, 235],
+          "CommentColor": [114, 114, 114],
+          "BlockQuoteColor": [140, 224, 10]
+        },
+        "python": {
+          "CommentColor": [114, 114, 114],
+          "KeywordColor": [108, 67, 165],
+          "StringsColor": [140, 224, 10],
+          "ErrorColor": [127, 0, 7]
+        },
+        "simscape": {
+          "CommentColor": [114, 114, 114],
+          "KeywordColor": [108, 67, 165],
+          "StringsColor": [140, 224, 10],
+          "UnterminatedStringColor": [127, 0, 7]
+        },
         "tlc": {
           "CommentColor": [114, 114, 114],
           "KeywordColor": [108, 67, 165],
           "MacroColor": [255, 185, 0],
+          "StringsColor": [140, 224, 10]
+        },
+        "typescript": {
+          "CommentColor": [114, 114, 114],
+          "KeywordColor": [108, 67, 165],
           "StringsColor": [140, 224, 10]
         },
         "verilog": {
@@ -76,6 +122,17 @@
           "KeywordColor": [108, 67, 165],
           "OperatorColor": [255, 185, 0],
           "StringColor": [140, 224, 10]
+        },
+        "xml": {
+          "AttributeNameColor": [255, 185, 0],
+          "AttributeValueColor": [255, 185, 0],
+          "CdataSectionColor": [0, 141, 248],
+          "CharacterColor": [0, 215, 235],
+          "CommentColor": [114, 114, 114],
+          "DoctypeDeclarationColor": [140, 224, 10],
+          "ErrorColor": [127, 0, 7],
+          "ProcessingInstructionColor": [140, 224, 10],
+          "TagColor": [255, 0, 15]
         }
       }
     },
